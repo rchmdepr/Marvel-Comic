@@ -3,8 +3,8 @@ import 'package:crypto/crypto.dart';
 
 class ApiConstants {
   // Ganti dengan kunci API Marvel Anda
-  static const String publicKey = '1d7cb00caad9e2392d7efb4275ea7ef5';
-  static const String privateKey = '8426d6d11b1aba6567f2d93ca4734fba884ea660';
+  static const String publicKey = 'YOUR_PUBLIC_KEY_HERE';
+  static const String privateKey = 'YOUR_PRIVATE_KEY_HERE';
   
   static const String baseUrl = 'https://gateway.marvel.com/v1/public/';
   
